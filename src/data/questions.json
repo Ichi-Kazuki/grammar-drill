@@ -1,0 +1,240 @@
+[
+  {
+    "id": "s001",
+    "type": "structure",
+    "category": "dummy-subject",
+    "difficulty": "easy",
+    "explanation": "\"It\" is the dummy subject used before an infinitive clause (\"It is important to review...\"). \"This\", \"That\", and \"There\" do not fit this pattern.",
+    "sentenceWithBlank": "___ is important to review the material before the exam.",
+    "choices": [
+      { "key": "A", "text": "It" },
+      { "key": "B", "text": "This" },
+      { "key": "C", "text": "That" },
+      { "key": "D", "text": "There" }
+    ],
+    "correctChoiceKey": "A"
+  },
+  {
+    "id": "s002",
+    "type": "structure",
+    "category": "noun-clause",
+    "difficulty": "medium",
+    "explanation": "\"Who\" functions as the subject of the embedded noun clause \"who will chair...\". \"Whom\" is objective case, \"whose\" requires a following noun, and \"which\" is not typically used to refer to people here.",
+    "sentenceWithBlank": "The committee has not yet decided ___ will chair next year's conference.",
+    "choices": [
+      { "key": "A", "text": "who" },
+      { "key": "B", "text": "whom" },
+      { "key": "C", "text": "whose" },
+      { "key": "D", "text": "which" }
+    ],
+    "correctChoiceKey": "A"
+  },
+  {
+    "id": "s003",
+    "type": "structure",
+    "category": "parallel-structure",
+    "difficulty": "medium",
+    "explanation": "The list of qualities must be grammatically parallel: \"patient, persistent, and flexible\" are all adjectives.",
+    "sentenceWithBlank": "Successful negotiators must be patient, persistent, and ___.",
+    "choices": [
+      { "key": "A", "text": "show flexibility" },
+      { "key": "B", "text": "flexible" },
+      { "key": "C", "text": "flexibility" },
+      { "key": "D", "text": "they are flexible" }
+    ],
+    "correctChoiceKey": "B"
+  },
+  {
+    "id": "s004",
+    "type": "structure",
+    "category": "comparatives",
+    "difficulty": "easy",
+    "explanation": "One-syllable adjectives like \"light\" form the comparative with \"-er\": \"lighter\". \"More light\" is redundant, and \"the lightest\" is a superlative, not a comparative.",
+    "sentenceWithBlank": "The new laptop is much ___ than the previous model.",
+    "choices": [
+      { "key": "A", "text": "light" },
+      { "key": "B", "text": "lighter" },
+      { "key": "C", "text": "more light" },
+      { "key": "D", "text": "the lightest" }
+    ],
+    "correctChoiceKey": "B"
+  },
+  {
+    "id": "s005",
+    "type": "structure",
+    "category": "relative-clause",
+    "difficulty": "medium",
+    "explanation": "\"Whose\" is the possessive relative pronoun connecting \"frog\" to \"skin\" (\"a frog whose skin changes color\"). The other options either lack the possessive relationship or are grammatically malformed.",
+    "sentenceWithBlank": "Scientists discovered a new species of frog ___ skin changes color with temperature.",
+    "choices": [
+      { "key": "A", "text": "which" },
+      { "key": "B", "text": "whose" },
+      { "key": "C", "text": "who" },
+      { "key": "D", "text": "that its" }
+    ],
+    "correctChoiceKey": "B"
+  },
+  {
+    "id": "s006",
+    "type": "structure",
+    "category": "gerund-infinitive",
+    "difficulty": "hard",
+    "explanation": "The verb \"suggest\" is followed by a gerund (\"suggested postponing\"), not a bare infinitive or past tense form.",
+    "sentenceWithBlank": "The manager suggested ___ the meeting until next week.",
+    "choices": [
+      { "key": "A", "text": "to postpone" },
+      { "key": "B", "text": "postponing" },
+      { "key": "C", "text": "postpone" },
+      { "key": "D", "text": "postponed" }
+    ],
+    "correctChoiceKey": "B"
+  },
+  {
+    "id": "s007",
+    "type": "structure",
+    "category": "conditionals",
+    "difficulty": "easy",
+    "explanation": "In a first conditional sentence, the \"if\" clause uses the present simple tense (\"if the weather is nice\"), while the main clause uses \"will\".",
+    "sentenceWithBlank": "If the weather ___ nice tomorrow, we will go hiking.",
+    "choices": [
+      { "key": "A", "text": "is" },
+      { "key": "B", "text": "will be" },
+      { "key": "C", "text": "was" },
+      { "key": "D", "text": "would be" }
+    ],
+    "correctChoiceKey": "A"
+  },
+  {
+    "id": "w001",
+    "type": "written_expression",
+    "category": "subject-verb-agreement",
+    "difficulty": "medium",
+    "explanation": "\"The number of X\" takes a singular verb, so \"have\" should be \"has\" (\"The number of applicants has increased\").",
+    "segments": [
+      { "kind": "text", "content": "The " },
+      { "kind": "underline", "index": 0, "content": "number" },
+      { "kind": "text", "content": " of applicants " },
+      { "kind": "underline", "index": 1, "content": "have" },
+      { "kind": "text", "content": " increased " },
+      { "kind": "underline", "index": 2, "content": "significantly" },
+      { "kind": "text", "content": " this " },
+      { "kind": "underline", "index": 3, "content": "year" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 1
+  },
+  {
+    "id": "w002",
+    "type": "written_expression",
+    "category": "articles",
+    "difficulty": "medium",
+    "explanation": "\"Unique\" begins with a consonant sound (/j/), so the article should be \"a\", not \"an\" (\"a unique opportunity\").",
+    "segments": [
+      { "kind": "text", "content": "She had " },
+      { "kind": "underline", "index": 0, "content": "an" },
+      { "kind": "text", "content": " unique opportunity to study " },
+      { "kind": "underline", "index": 1, "content": "abroad" },
+      { "kind": "text", "content": ", and she " },
+      { "kind": "underline", "index": 2, "content": "took" },
+      { "kind": "text", "content": " it " },
+      { "kind": "underline", "index": 3, "content": "seriously" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 0
+  },
+  {
+    "id": "w003",
+    "type": "written_expression",
+    "category": "prepositions",
+    "difficulty": "medium",
+    "explanation": "The correct idiomatic preposition is \"known for\", not \"known of\".",
+    "segments": [
+      { "kind": "text", "content": "The professor is responsible " },
+      { "kind": "underline", "index": 0, "content": "for" },
+      { "kind": "text", "content": " grading all the " },
+      { "kind": "underline", "index": 1, "content": "exams" },
+      { "kind": "text", "content": ", and she is known " },
+      { "kind": "underline", "index": 2, "content": "of" },
+      { "kind": "text", "content": " her fairness " },
+      { "kind": "underline", "index": 3, "content": "toward" },
+      { "kind": "text", "content": " students." }
+    ],
+    "correctSegmentIndex": 2
+  },
+  {
+    "id": "w004",
+    "type": "written_expression",
+    "category": "verb-tense",
+    "difficulty": "hard",
+    "explanation": "An action completed before another past action requires the past perfect (\"had already finished\"), not the simple past.",
+    "segments": [
+      { "kind": "text", "content": "By the time the guests " },
+      { "kind": "underline", "index": 0, "content": "arrived" },
+      { "kind": "text", "content": ", the host " },
+      { "kind": "underline", "index": 1, "content": "already finished" },
+      { "kind": "text", "content": " preparing the " },
+      { "kind": "underline", "index": 2, "content": "meal" },
+      { "kind": "text", "content": " for the " },
+      { "kind": "underline", "index": 3, "content": "party" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 1
+  },
+  {
+    "id": "w005",
+    "type": "written_expression",
+    "category": "pronoun-agreement",
+    "difficulty": "medium",
+    "explanation": "\"Each\" is grammatically singular, so the pronoun should agree in the singular (\"his or her essay\"), not the plural \"their\".",
+    "segments": [
+      { "kind": "text", "content": "Each of the students must submit " },
+      { "kind": "underline", "index": 0, "content": "their" },
+      { "kind": "text", "content": " essay " },
+      { "kind": "underline", "index": 1, "content": "before" },
+      { "kind": "text", "content": " the " },
+      { "kind": "underline", "index": 2, "content": "deadline" },
+      { "kind": "text", "content": " on " },
+      { "kind": "underline", "index": 3, "content": "Friday" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 0
+  },
+  {
+    "id": "w006",
+    "type": "written_expression",
+    "category": "parallel-structure",
+    "difficulty": "hard",
+    "explanation": "The three infinitive verbs after \"how to\" must be parallel — \"organizing\" should be \"organize\" to match \"write\" and \"present\".",
+    "segments": [
+      { "kind": "text", "content": "The workshop taught participants how to " },
+      { "kind": "underline", "index": 0, "content": "write" },
+      { "kind": "text", "content": " clearly, " },
+      { "kind": "underline", "index": 1, "content": "organizing" },
+      { "kind": "text", "content": " their ideas, and " },
+      { "kind": "underline", "index": 2, "content": "present" },
+      { "kind": "text", "content": " their " },
+      { "kind": "underline", "index": 3, "content": "conclusions" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 1
+  },
+  {
+    "id": "w007",
+    "type": "written_expression",
+    "category": "adjective-adverb",
+    "difficulty": "easy",
+    "explanation": "An adverb (\"exceptionally\") is needed to modify \"well\", not the adjective form \"exceptional\".",
+    "segments": [
+      { "kind": "text", "content": "The team performed " },
+      { "kind": "underline", "index": 0, "content": "exceptional" },
+      { "kind": "text", "content": " well " },
+      { "kind": "underline", "index": 1, "content": "during" },
+      { "kind": "text", "content": " the " },
+      { "kind": "underline", "index": 2, "content": "final" },
+      { "kind": "text", "content": " match of the " },
+      { "kind": "underline", "index": 3, "content": "season" },
+      { "kind": "text", "content": "." }
+    ],
+    "correctSegmentIndex": 0
+  }
+]
