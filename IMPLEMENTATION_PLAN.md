@@ -299,7 +299,10 @@ Wrangler CLIでの手動デプロイではなく、**GitHubリポジトリ連携
 
 - ビルドコマンド: `npm run lint && npm run test && npm run build`
 - 出力ディレクトリ: `dist`
-- `public/_redirects`に`/*    /index.html   200`を設置(SPAのため)
+- SPAフォールバックは`public/_redirects`の`/* /index.html 200`ではなく、`wrangler.jsonc`の
+  `assets.not_found_handling: "single-page-application"`で行う。Cloudflareの新しいWorkers静的アセット
+  配信では、この2つを併用すると`.html`/`/index`を剥がすリダイレクトと`_redirects`のcatch-allルールが
+  互いを再トリガーし、無限ループ(エラーコード100324)になるため。
 
 ### 完了条件
 mainブランチへのpushでCIが通過し、Cloudflare Pagesに自動デプロイされ、発行されたURLで実機(スマホ実機を含む)から一連の操作ができる。
